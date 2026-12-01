@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-28T02:57:34Z",
+ "as_of": "2026-12-01T01:33:53Z",
  "inflation": {
   "pce_yoy": 3.84,
   "cpi_yoy": 4.08,
@@ -8,7 +8,7 @@
   "direction": "rising",
   "sub": {
    "ppi_yoy": 12.79,
-   "breakeven_5y": 2.16,
+   "breakeven_5y": 2.17,
    "oil": {
     "last": 82.24,
     "spark": [
