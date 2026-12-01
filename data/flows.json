@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01T01:33:53Z",
+ "as_of": "2026-12-01T21:02:41Z",
  "regime": "peak",
  "nodes": [
   {
@@ -264,11 +264,10 @@
   },
   {
    "asset": "gold",
-   "price": 3630.699951171875,
-   "trend_3mo": -18.98,
+   "price": 3640.39990234375,
+   "trend_3mo": -18.77,
    "trend_unit": "%",
    "spark": [
-    4133.2998,
     4114.0,
     4238.7998,
     4351.6001,
@@ -387,18 +386,18 @@
     3561.8999,
     3535.8,
     3639.6001,
-    3630.7
+    3665.8,
+    3640.3999
    ],
    "driver": "Driver: REAL yields (yield \u2212 inflation). Bonds are its competitor, not war headlines.",
    "stale": false
   },
   {
    "asset": "stocks",
-   "price": 7297.49,
-   "trend_3mo": -5.61,
+   "price": 7344.73,
+   "trend_3mo": -4.76,
    "trend_unit": "%",
    "spark": [
-    7386.65,
     7266.99,
     7394.3,
     7431.46,
@@ -517,7 +516,8 @@
     7237.17,
     7201.09,
     7182.78,
-    7297.49
+    7297.49,
+    7344.73
    ],
    "driver": "Driver: risk appetite + liquidity. Printed money tends to end up here.",
    "stale": false
