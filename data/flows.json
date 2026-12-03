@@ -1,14 +1,13 @@
 {
- "as_of": "2026-12-02T10:30:32Z",
+ "as_of": "2026-12-03T02:15:48Z",
  "regime": "peak",
  "nodes": [
   {
    "asset": "bonds",
-   "price": 4.93,
-   "trend_3mo": 20.0,
+   "price": 5.06,
+   "trend_3mo": 31.0,
    "trend_unit": "bp",
    "spark": [
-    4.56,
     4.53,
     4.55,
     4.45,
@@ -127,7 +126,8 @@
     4.91,
     4.85,
     4.94,
-    4.93
+    4.93,
+    5.06
    ],
    "driver": "The market everything else keys off. Driver: Fed expectations.",
    "stale": false
@@ -264,8 +264,8 @@
   },
   {
    "asset": "gold",
-   "price": 3649.39990234375,
-   "trend_3mo": -16.99,
+   "price": 3690.199951171875,
+   "trend_3mo": -16.41,
    "trend_unit": "%",
    "spark": [
     4238.7998,
@@ -387,19 +387,17 @@
     3639.6001,
     3665.8,
     3627.7,
-    3649.3999
+    3690.2
    ],
    "driver": "Driver: REAL yields (yield \u2212 inflation). Bonds are its competitor, not war headlines.",
    "stale": false
   },
   {
    "asset": "stocks",
-   "price": 7344.73,
-   "trend_3mo": -4.76,
+   "price": 7401.26,
+   "trend_3mo": -3.02,
    "trend_unit": "%",
    "spark": [
-    7266.99,
-    7394.3,
     7431.46,
     7554.29,
     7511.35,
@@ -517,7 +515,9 @@
     7201.09,
     7182.78,
     7297.49,
-    7344.73
+    7344.73,
+    7404.2,
+    7401.26
    ],
    "driver": "Driver: risk appetite + liquidity. Printed money tends to end up here.",
    "stale": false
