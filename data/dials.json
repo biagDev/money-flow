@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T02:15:48Z",
+ "as_of": "2026-12-04T04:16:38Z",
  "inflation": {
   "pce_yoy": 3.84,
   "cpi_yoy": 4.08,
@@ -8,7 +8,7 @@
   "direction": "rising",
   "sub": {
    "ppi_yoy": 12.79,
-   "breakeven_5y": 2.19,
+   "breakeven_5y": 2.15,
    "oil": {
     "last": 86.72,
     "spark": [
@@ -53,7 +53,7 @@
    "nfp": {
     "actual": 165
    },
-   "claims_4wk": 196.0,
+   "claims_4wk": 194.0,
    "jolts": 7.7
   }
  },
