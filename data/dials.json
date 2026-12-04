@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T04:16:38Z",
+ "as_of": "2026-12-04T20:33:40Z",
  "inflation": {
   "pce_yoy": 3.84,
   "cpi_yoy": 4.08,
@@ -47,11 +47,11 @@
   }
  },
  "employment": {
-  "unrate": 4.1,
+  "unrate": 4.0,
   "direction": "stable",
   "sub": {
    "nfp": {
-    "actual": 165
+    "actual": -6
    },
    "claims_4wk": 194.0,
    "jolts": 7.7
@@ -67,7 +67,7 @@
    },
    {
     "dial": "employment",
-    "reading": "unemployment holds near 4.1% with no stress",
+    "reading": "unemployment holds near 4.0% but hiring has slowed to +47K/3mo",
     "implication": "gives the Fed room to be hawkish"
    }
   ]

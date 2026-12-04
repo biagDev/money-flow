@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T08:43:22Z",
+ "as_of": "2026-12-04T20:33:40Z",
  "curve": {
   "today": [
    {
@@ -880,7 +880,7 @@
   "corr_12mo": -0.77,
   "confirm": {
    "expected": "gold down",
-   "actual": "-19.1%/3mo",
+   "actual": "-16.1%/3mo",
    "status": "confirmed"
   }
  },
@@ -2441,12 +2441,12 @@
    },
    {
     "says": "Gold down",
-    "doing": "Gold -19.1% / 3mo",
+    "doing": "Gold -16.1% / 3mo",
     "status": "confirmed"
    },
    {
     "says": "Stocks flat",
-    "doing": "SPX -3.0% / 3mo",
+    "doing": "SPX -3.4% / 3mo",
     "status": "diverging"
    },
    {
