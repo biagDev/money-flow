@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T04:16:38Z",
+ "as_of": "2026-12-04T08:43:22Z",
  "regime": "peak",
  "nodes": [
   {
@@ -264,8 +264,8 @@
   },
   {
    "asset": "gold",
-   "price": 3713.5,
-   "trend_3mo": -18.2,
+   "price": 3671.89990234375,
+   "trend_3mo": -19.12,
    "trend_unit": "%",
    "spark": [
     4354.3999,
@@ -387,7 +387,7 @@
     3627.7,
     3679.5,
     3770.8999,
-    3713.5
+    3671.8999
    ],
    "driver": "Driver: REAL yields (yield \u2212 inflation). Bonds are its competitor, not war headlines.",
    "stale": false
