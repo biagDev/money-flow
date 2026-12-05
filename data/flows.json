@@ -1,14 +1,13 @@
 {
- "as_of": "2026-12-04T20:33:40Z",
+ "as_of": "2026-12-05T02:39:57Z",
  "regime": "peak",
  "nodes": [
   {
    "asset": "bonds",
-   "price": 5.07,
-   "trend_3mo": 28.0,
+   "price": 5.08,
+   "trend_3mo": 29.0,
    "trend_unit": "bp",
    "spark": [
-    4.55,
     4.45,
     4.48,
     4.47,
@@ -127,7 +126,8 @@
     4.94,
     4.93,
     5.06,
-    5.07
+    5.07,
+    5.08
    ],
    "driver": "The market everything else keys off. Driver: Fed expectations.",
    "stale": false
@@ -264,8 +264,8 @@
   },
   {
    "asset": "gold",
-   "price": 3808.699951171875,
-   "trend_3mo": -16.11,
+   "price": 3820.10009765625,
+   "trend_3mo": -15.85,
    "trend_unit": "%",
    "spark": [
     4354.3999,
@@ -387,7 +387,7 @@
     3627.7,
     3679.5,
     3770.8999,
-    3808.7
+    3820.1001
    ],
    "driver": "Driver: REAL yields (yield \u2212 inflation). Bonds are its competitor, not war headlines.",
    "stale": false
