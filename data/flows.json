@@ -1,14 +1,13 @@
 {
- "as_of": "2026-12-05T11:56:51Z",
+ "as_of": "2026-12-08T01:39:48Z",
  "regime": "peak",
  "nodes": [
   {
    "asset": "bonds",
-   "price": 5.08,
-   "trend_3mo": 29.0,
+   "price": 5.01,
+   "trend_3mo": 24.0,
    "trend_unit": "bp",
    "spark": [
-    4.45,
     4.48,
     4.47,
     4.43,
@@ -127,22 +126,18 @@
     4.93,
     5.06,
     5.07,
-    5.08
+    5.08,
+    5.01
    ],
    "driver": "The market everything else keys off. Driver: Fed expectations.",
    "stale": false
   },
   {
    "asset": "dollar",
-   "price": 123.9881,
-   "trend_3mo": 4.76,
+   "price": 124.5892,
+   "trend_3mo": 5.47,
    "trend_unit": "%",
    "spark": [
-    120.0831,
-    120.034,
-    119.9617,
-    119.9134,
-    120.1174,
     119.5073,
     119.3158,
     119.256,
@@ -257,18 +252,22 @@
     124.0404,
     123.9998,
     124.1034,
-    123.9881
+    123.9881,
+    124.3334,
+    124.3031,
+    124.4114,
+    124.6154,
+    124.5892
    ],
    "driver": "Driver: bond yield differentials vs other currencies. ~90% of forex is this.",
    "stale": false
   },
   {
    "asset": "gold",
-   "price": 3783.300048828125,
-   "trend_3mo": -16.67,
+   "price": 3798.5,
+   "trend_3mo": -15.15,
    "trend_unit": "%",
    "spark": [
-    4354.3999,
     4381.3999,
     4245.8999,
     4202.7002,
@@ -387,7 +386,8 @@
     3627.7,
     3679.5,
     3770.8999,
-    3783.3
+    3783.3,
+    3798.5
    ],
    "driver": "Driver: REAL yields (yield \u2212 inflation). Bonds are its competitor, not war headlines.",
    "stale": false
