@@ -1,25 +1,25 @@
 {
- "as_of": "2026-12-07T02:09:26Z",
+ "as_of": "2026-12-14T09:14:29Z",
  "schema_version": 1,
  "engine_version": "2.0.0",
  "config_hash": "c3a2a1c6d7ad65482d19eae7551411c543fc26fb0393683b0bf9e0bbce274e9d",
  "min_sample_n": 20,
  "note": "Every accuracy figure is engine vs persistence vs naive, with n. Cells below the minimum sample are withheld, not shrunk.",
  "snapshots": 24,
- "resolved_claims": 130,
+ "resolved_claims": 141,
  "overall": {
   "h21": {
-   "n": 89,
+   "n": 92,
    "sufficient": true,
-   "engine": 50.6,
-   "persistence": 19.1,
+   "engine": 51.1,
+   "persistence": 18.5,
    "naive": 4.3,
    "coin_flip": 50.0
   },
   "h63": {
-   "n": 24,
+   "n": 32,
    "sufficient": true,
-   "engine": 41.7,
+   "engine": 43.8,
    "persistence": 12.5,
    "naive": 0.0,
    "coin_flip": 50.0
@@ -36,30 +36,30 @@
     "coin_flip": 50.0
    },
    "h63": {
-    "n": 6,
+    "n": 8,
     "sufficient": false,
     "coin_flip": 50.0,
-    "note": "insufficient sample: 6 of 20 needed",
-    "engine_withheld": 100.0,
+    "note": "insufficient sample: 8 of 20 needed",
+    "engine_withheld": 87.5,
     "persistence_withheld": 50.0,
     "naive_withheld": null
    }
   },
   "dollar": {
    "h21": {
-    "n": 20,
+    "n": 23,
     "sufficient": true,
-    "engine": 40.0,
-    "persistence": 35.0,
+    "engine": 43.5,
+    "persistence": 30.4,
     "naive": null,
     "coin_flip": 50.0
    },
    "h63": {
-    "n": 4,
+    "n": 6,
     "sufficient": false,
     "coin_flip": 50.0,
-    "note": "insufficient sample: 4 of 20 needed",
-    "engine_withheld": 0.0,
+    "note": "insufficient sample: 6 of 20 needed",
+    "engine_withheld": 33.3,
     "persistence_withheld": 0.0,
     "naive_withheld": null
    }
@@ -74,11 +74,11 @@
     "coin_flip": 50.0
    },
    "h63": {
-    "n": 8,
+    "n": 9,
     "sufficient": false,
     "coin_flip": 50.0,
-    "note": "insufficient sample: 8 of 20 needed",
-    "engine_withheld": 50.0,
+    "note": "insufficient sample: 9 of 20 needed",
+    "engine_withheld": 55.6,
     "persistence_withheld": 0.0,
     "naive_withheld": null
    }
@@ -93,10 +93,10 @@
     "coin_flip": 50.0
    },
    "h63": {
-    "n": 6,
+    "n": 9,
     "sufficient": false,
     "coin_flip": 50.0,
-    "note": "insufficient sample: 6 of 20 needed",
+    "note": "insufficient sample: 9 of 20 needed",
     "engine_withheld": 0.0,
     "persistence_withheld": 0.0,
     "naive_withheld": 0.0
@@ -127,9 +127,9 @@
   },
   {
    "bucket": "0.45-0.55",
-   "n": 7,
+   "n": 8,
    "sufficient": false,
-   "note": "insufficient sample: 7 of 20"
+   "note": "insufficient sample: 8 of 20"
   },
   {
    "bucket": "0.55-0.70",
