@@ -1,26 +1,26 @@
 {
- "as_of": "2026-12-21T00:01:11Z",
+ "as_of": "2026-12-28T00:23:21Z",
  "schema_version": 1,
  "engine_version": "2.0.0",
  "config_hash": "c3a2a1c6d7ad65482d19eae7551411c543fc26fb0393683b0bf9e0bbce274e9d",
  "min_sample_n": 20,
  "note": "Every accuracy figure is engine vs persistence vs naive, with n. Cells below the minimum sample are withheld, not shrunk.",
  "snapshots": 24,
- "resolved_claims": 150,
+ "resolved_claims": 156,
  "overall": {
   "h21": {
-   "n": 92,
+   "n": 93,
    "sufficient": true,
-   "engine": 51.1,
-   "persistence": 18.5,
+   "engine": 50.5,
+   "persistence": 18.3,
    "naive": 4.3,
    "coin_flip": 50.0
   },
   "h63": {
-   "n": 41,
+   "n": 46,
    "sufficient": true,
-   "engine": 46.3,
-   "persistence": 9.8,
+   "engine": 45.7,
+   "persistence": 8.7,
    "naive": 0.0,
    "coin_flip": 50.0
   }
@@ -36,12 +36,12 @@
     "coin_flip": 50.0
    },
    "h63": {
-    "n": 10,
+    "n": 12,
     "sufficient": false,
     "coin_flip": 50.0,
-    "note": "insufficient sample: 10 of 20 needed",
-    "engine_withheld": 70.0,
-    "persistence_withheld": 40.0,
+    "note": "insufficient sample: 12 of 20 needed",
+    "engine_withheld": 58.3,
+    "persistence_withheld": 33.3,
     "naive_withheld": null
    }
   },
@@ -55,21 +55,21 @@
     "coin_flip": 50.0
    },
    "h63": {
-    "n": 8,
+    "n": 10,
     "sufficient": false,
     "coin_flip": 50.0,
-    "note": "insufficient sample: 8 of 20 needed",
-    "engine_withheld": 50.0,
+    "note": "insufficient sample: 10 of 20 needed",
+    "engine_withheld": 60.0,
     "persistence_withheld": 0.0,
     "naive_withheld": null
    }
   },
   "gold": {
    "h21": {
-    "n": 23,
+    "n": 24,
     "sufficient": true,
-    "engine": 69.6,
-    "persistence": 4.3,
+    "engine": 66.7,
+    "persistence": 4.2,
     "naive": null,
     "coin_flip": 50.0
    },
@@ -93,10 +93,10 @@
     "coin_flip": 50.0
    },
    "h63": {
-    "n": 11,
+    "n": 12,
     "sufficient": false,
     "coin_flip": 50.0,
-    "note": "insufficient sample: 11 of 20 needed",
+    "note": "insufficient sample: 12 of 20 needed",
     "engine_withheld": 0.0,
     "persistence_withheld": 0.0,
     "naive_withheld": 0.0
